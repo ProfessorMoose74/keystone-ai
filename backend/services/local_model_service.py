@@ -1,7 +1,7 @@
 import os
 import logging
 from typing import Dict, Any, Optional
-from transformers import AutoTokenizer, AutoModelForCausalLM, pipeline
+from transformers import AutoTokenizer, AutoModelForCausalLM, pipeline, BitsAndBytesConfig
 import torch
 from core.config import settings
 
@@ -15,6 +15,8 @@ class LocalModelService:
         self.is_loaded = False
         self.model_path = settings.LOCAL_MODEL_PATH
         self.model_name = "google/gemma-2b"
+        self.gpu_type = self._detect_gpu_type()
+        self.device = self._get_optimal_device()
         
     async def initialize(self):
         if self.is_loaded:
@@ -41,22 +43,40 @@ class LocalModelService:
                 cache_dir=self.model_path
             )
             
-            device = "cuda" if torch.cuda.is_available() else "cpu"
-            
+            # Configure quantization for better GPU memory usage
+            quantization_config = None
+            if self.device != "cpu" and torch.cuda.is_available():
+                quantization_config = BitsAndBytesConfig(
+                    load_in_4bit=True,
+                    bnb_4bit_quant_type="nf4",
+                    bnb_4bit_compute_dtype=torch.float16,
+                    bnb_4bit_use_double_quant=True
+                )
+
             self.model = AutoModelForCausalLM.from_pretrained(
                 self.model_name,
-                torch_dtype=torch.float16 if device == "cuda" else torch.float32,
+                torch_dtype=torch.float16 if self.device != "cpu" else torch.float32,
                 cache_dir=self.model_path,
-                device_map="auto" if device == "cuda" else None
+                device_map="auto" if self.device != "cpu" else None,
+                quantization_config=quantization_config,
+                trust_remote_code=True
             )
             
+            # Determine device ID for pipeline
+            device_id = -1  # CPU default
+            if self.device == "cuda" and torch.cuda.is_available():
+                device_id = 0
+            elif self.device == "mps" and torch.backends.mps.is_available():
+                device_id = 0  # MPS uses device 0
+
             self.pipeline = pipeline(
                 "text-generation",
                 model=self.model,
                 tokenizer=self.tokenizer,
-                device=0 if device == "cuda" else -1
+                device=device_id,
+                torch_dtype=torch.float16 if self.device != "cpu" else torch.float32
             )
-            
+
             self.tokenizer.save_pretrained(self.model_path)
             self.model.save_pretrained(self.model_path)
             
@@ -191,9 +211,63 @@ Response:"""
         return {
             "is_loaded": self.is_loaded,
             "model_path": self.model_path,
-            "device": "cuda" if torch.cuda.is_available() else "cpu",
+            "device": self.device,
+            "gpu_type": self.gpu_type,
             "cuda_available": torch.cuda.is_available(),
+            "mps_available": torch.backends.mps.is_available() if hasattr(torch.backends, 'mps') else False,
+            "gpu_memory": self._get_gpu_memory(),
             "model_name": self.model_name
         }
+
+    def _detect_gpu_type(self) -> str:
+        """Detect the type of GPU available"""
+        if torch.cuda.is_available():
+            gpu_name = torch.cuda.get_device_name(0).lower()
+            if "nvidia" in gpu_name or "geforce" in gpu_name or "quadro" in gpu_name or "tesla" in gpu_name:
+                return "nvidia"
+            elif "amd" in gpu_name or "radeon" in gpu_name:
+                return "amd"
+            else:
+                return "cuda"  # Generic CUDA-compatible
+        elif hasattr(torch.backends, 'mps') and torch.backends.mps.is_available():
+            return "apple_silicon"
+        else:
+            return "cpu"
+
+    def _get_optimal_device(self) -> str:
+        """Get the optimal device for model inference"""
+        # Check environment variable override
+        gpu_type = os.getenv("GPU_TYPE", "").lower()
+        if gpu_type in ["nvidia", "amd", "cuda"]:
+            if torch.cuda.is_available():
+                return "cuda"
+
+        # Auto-detect best device
+        if torch.cuda.is_available():
+            return "cuda"
+        elif hasattr(torch.backends, 'mps') and torch.backends.mps.is_available():
+            return "mps"
+        else:
+            return "cpu"
+
+    def _get_gpu_memory(self) -> Dict[str, Any]:
+        """Get GPU memory information"""
+        if self.device == "cuda" and torch.cuda.is_available():
+            try:
+                total_memory = torch.cuda.get_device_properties(0).total_memory
+                allocated_memory = torch.cuda.memory_allocated(0)
+                cached_memory = torch.cuda.memory_reserved(0)
+
+                return {
+                    "total_gb": round(total_memory / 1024**3, 2),
+                    "allocated_gb": round(allocated_memory / 1024**3, 2),
+                    "cached_gb": round(cached_memory / 1024**3, 2),
+                    "free_gb": round((total_memory - cached_memory) / 1024**3, 2)
+                }
+            except Exception as e:
+                logger.warning(f"Could not get GPU memory info: {e}")
+                return {"error": str(e)}
+
+        return {"device": self.device, "memory": "N/A"}
 
 local_model_service = LocalModelService()

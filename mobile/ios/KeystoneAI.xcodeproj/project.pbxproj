@@ -1,0 +1,503 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000001 /* KeystoneAIApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000011 /* KeystoneAIApp.swift */; };
+		A10000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000012 /* ContentView.swift */; };
+		A10000003 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000013 /* Assets.xcassets */; };
+		A10000004 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000016 /* Preview Assets.xcassets */; };
+		A10000005 /* VoiceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000021 /* VoiceService.swift */; };
+		A10000006 /* HealthKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000022 /* HealthKitService.swift */; };
+		A10000007 /* CalendarService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000023 /* CalendarService.swift */; };
+		A10000008 /* SemanticSearchService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000024 /* SemanticSearchService.swift */; };
+		A10000009 /* EmbeddingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000025 /* EmbeddingService.swift */; };
+		A10000010 /* IntelligentNotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000026 /* IntelligentNotificationService.swift */; };
+		A10000031 /* PersonalizationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000051 /* PersonalizationService.swift */; };
+		A10000032 /* PersonalGrowthAnalytics.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000052 /* PersonalGrowthAnalytics.swift */; };
+		A10000033 /* CommunityService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000053 /* CommunityService.swift */; };
+		A10000034 /* AccountManagementService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000054 /* AccountManagementService.swift */; };
+		A10000035 /* LocalizationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000055 /* LocalizationService.swift */; };
+		A10000036 /* IntentHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000061 /* IntentHandler.swift */; };
+		A10000037 /* KeystoneWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000071 /* KeystoneWidgets.swift */; };
+		A10000041 /* CloudKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A10000081 /* CloudKit.framework */; };
+		A10000042 /* HealthKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A10000082 /* HealthKit.framework */; };
+		A10000043 /* Speech.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A10000083 /* Speech.framework */; };
+		A10000044 /* EventKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A10000084 /* EventKit.framework */; };
+		A10000045 /* UserNotifications.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A10000085 /* UserNotifications.framework */; };
+		A10000046 /* CoreML.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A10000086 /* CoreML.framework */; };
+		A10000047 /* NaturalLanguage.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A10000087 /* NaturalLanguage.framework */; };
+		A10000048 /* Intents.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A10000088 /* Intents.framework */; };
+		A10000049 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A10000089 /* WidgetKit.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A10000011 /* KeystoneAIApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeystoneAIApp.swift; sourceTree = "<group>"; };
+		A10000012 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A10000013 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A10000016 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		A10000018 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A10000019 /* KeystoneAI.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = KeystoneAI.entitlements; sourceTree = "<group>"; };
+		A10000021 /* VoiceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceService.swift; sourceTree = "<group>"; };
+		A10000022 /* HealthKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitService.swift; sourceTree = "<group>"; };
+		A10000023 /* CalendarService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarService.swift; sourceTree = "<group>"; };
+		A10000024 /* SemanticSearchService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SemanticSearchService.swift; sourceTree = "<group>"; };
+		A10000025 /* EmbeddingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmbeddingService.swift; sourceTree = "<group>"; };
+		A10000026 /* IntelligentNotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntelligentNotificationService.swift; sourceTree = "<group>"; };
+		A10000051 /* PersonalizationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonalizationService.swift; sourceTree = "<group>"; };
+		A10000052 /* PersonalGrowthAnalytics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonalGrowthAnalytics.swift; sourceTree = "<group>"; };
+		A10000053 /* CommunityService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommunityService.swift; sourceTree = "<group>"; };
+		A10000054 /* AccountManagementService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountManagementService.swift; sourceTree = "<group>"; };
+		A10000055 /* LocalizationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalizationService.swift; sourceTree = "<group>"; };
+		A10000061 /* IntentHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntentHandler.swift; sourceTree = "<group>"; };
+		A10000071 /* KeystoneWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeystoneWidgets.swift; sourceTree = "<group>"; };
+		A10000081 /* CloudKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CloudKit.framework; path = System/Library/Frameworks/CloudKit.framework; sourceTree = SDKROOT; };
+		A10000082 /* HealthKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = HealthKit.framework; path = System/Library/Frameworks/HealthKit.framework; sourceTree = SDKROOT; };
+		A10000083 /* Speech.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Speech.framework; path = System/Library/Frameworks/Speech.framework; sourceTree = SDKROOT; };
+		A10000084 /* EventKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = EventKit.framework; path = System/Library/Frameworks/EventKit.framework; sourceTree = SDKROOT; };
+		A10000085 /* UserNotifications.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UserNotifications.framework; path = System/Library/Frameworks/UserNotifications.framework; sourceTree = SDKROOT; };
+		A10000086 /* CoreML.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreML.framework; path = System/Library/Frameworks/CoreML.framework; sourceTree = SDKROOT; };
+		A10000087 /* NaturalLanguage.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = NaturalLanguage.framework; path = System/Library/Frameworks/NaturalLanguage.framework; sourceTree = SDKROOT; };
+		A10000088 /* Intents.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Intents.framework; path = System/Library/Frameworks/Intents.framework; sourceTree = SDKROOT; };
+		A10000089 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		A1000008E /* KeystoneAI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KeystoneAI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A100000BB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000041 /* CloudKit.framework in Frameworks */,
+				A10000042 /* HealthKit.framework in Frameworks */,
+				A10000043 /* Speech.framework in Frameworks */,
+				A10000044 /* EventKit.framework in Frameworks */,
+				A10000045 /* UserNotifications.framework in Frameworks */,
+				A10000046 /* CoreML.framework in Frameworks */,
+				A10000047 /* NaturalLanguage.framework in Frameworks */,
+				A10000048 /* Intents.framework in Frameworks */,
+				A10000049 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A100000B5 = {
+			isa = PBXGroup;
+			children = (
+				A100000C0 /* KeystoneAI */,
+				A100000C1 /* KeystoneAIWidgets */,
+				A100000C2 /* Intents */,
+				A100000C3 /* Frameworks */,
+				A100000BF /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A100000BF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A1000008E /* KeystoneAI.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A100000C0 /* KeystoneAI */ = {
+			isa = PBXGroup;
+			children = (
+				A10000011 /* KeystoneAIApp.swift */,
+				A10000012 /* ContentView.swift */,
+				A100000C4 /* Services */,
+				A10000013 /* Assets.xcassets */,
+				A10000018 /* Info.plist */,
+				A10000019 /* KeystoneAI.entitlements */,
+				A100000C5 /* Preview Content */,
+			);
+			path = KeystoneAI;
+			sourceTree = "<group>";
+		};
+		A100000C1 /* KeystoneAIWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				A10000071 /* KeystoneWidgets.swift */,
+			);
+			path = KeystoneAIWidgets;
+			sourceTree = "<group>";
+		};
+		A100000C2 /* Intents */ = {
+			isa = PBXGroup;
+			children = (
+				A10000061 /* IntentHandler.swift */,
+			);
+			path = Intents;
+			sourceTree = "<group>";
+		};
+		A100000C3 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A10000081 /* CloudKit.framework */,
+				A10000082 /* HealthKit.framework */,
+				A10000083 /* Speech.framework */,
+				A10000084 /* EventKit.framework */,
+				A10000085 /* UserNotifications.framework */,
+				A10000086 /* CoreML.framework */,
+				A10000087 /* NaturalLanguage.framework */,
+				A10000088 /* Intents.framework */,
+				A10000089 /* WidgetKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A100000C4 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A10000021 /* VoiceService.swift */,
+				A10000022 /* HealthKitService.swift */,
+				A10000023 /* CalendarService.swift */,
+				A10000024 /* SemanticSearchService.swift */,
+				A10000025 /* EmbeddingService.swift */,
+				A10000026 /* IntelligentNotificationService.swift */,
+				A10000051 /* PersonalizationService.swift */,
+				A10000052 /* PersonalGrowthAnalytics.swift */,
+				A10000053 /* CommunityService.swift */,
+				A10000054 /* AccountManagementService.swift */,
+				A10000055 /* LocalizationService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A100000C5 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				A10000016 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A100000BD /* KeystoneAI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A100000CC /* Build configuration list for PBXNativeTarget "KeystoneAI" */;
+			buildPhases = (
+				A100000BA /* Sources */,
+				A100000BB /* Frameworks */,
+				A100000BC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KeystoneAI;
+			productName = KeystoneAI;
+			productReference = A1000008E /* KeystoneAI.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A100000B6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1530;
+				LastUpgradeCheck = 1530;
+				TargetAttributes = {
+					A100000BD = {
+						CreatedOnToolsVersion = 15.3;
+					};
+				};
+			};
+			buildConfigurationList = A100000B9 /* Build configuration list for PBXProject "KeystoneAI" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				am,
+				ti,
+				om,
+				ar,
+				he,
+				es,
+				fr,
+				de,
+			);
+			mainGroup = A100000B5;
+			productRefGroup = A100000BF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A100000BD /* KeystoneAI */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A100000BC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000004 /* Preview Assets.xcassets in Resources */,
+				A10000003 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A100000BA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000002 /* ContentView.swift in Sources */,
+				A10000001 /* KeystoneAIApp.swift in Sources */,
+				A10000005 /* VoiceService.swift in Sources */,
+				A10000006 /* HealthKitService.swift in Sources */,
+				A10000007 /* CalendarService.swift in Sources */,
+				A10000008 /* SemanticSearchService.swift in Sources */,
+				A10000009 /* EmbeddingService.swift in Sources */,
+				A10000010 /* IntelligentNotificationService.swift in Sources */,
+				A10000031 /* PersonalizationService.swift in Sources */,
+				A10000032 /* PersonalGrowthAnalytics.swift in Sources */,
+				A10000033 /* CommunityService.swift in Sources */,
+				A10000034 /* AccountManagementService.swift in Sources */,
+				A10000035 /* LocalizationService.swift in Sources */,
+				A10000036 /* IntentHandler.swift in Sources */,
+				A10000037 /* KeystoneWidgets.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A100000CA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A100000CB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A100000CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = KeystoneAI/KeystoneAI.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"KeystoneAI/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = KeystoneAI/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Keystone AI";
+				INFOPLIST_KEY_LSHasLocalizedLaunchScreen = YES;
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "Keystone AI uses calendar access to provide contextual wisdom based on your scheduled events and appointments.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Keystone AI uses HealthKit to track mindfulness sessions and correlate them with your spiritual growth progress.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Keystone AI can log mindfulness sessions to your Health app to track your spiritual wellness journey.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Keystone AI uses microphone access to enable voice input for asking questions and interacting with the AI assistant.";
+				INFOPLIST_KEY_NSRemindersUsageDescription = "Keystone AI can create reminders for daily devotions, study sessions, and spiritual growth activities.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Keystone AI uses speech recognition to convert your voice input into text for natural conversation with the AI assistant.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.keystoneai.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A100000CE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = KeystoneAI/KeystoneAI.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"KeystoneAI/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = KeystoneAI/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Keystone AI";
+				INFOPLIST_KEY_LSHasLocalizedLaunchScreen = YES;
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "Keystone AI uses calendar access to provide contextual wisdom based on your scheduled events and appointments.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Keystone AI uses HealthKit to track mindfulness sessions and correlate them with your spiritual growth progress.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Keystone AI can log mindfulness sessions to your Health app to track your spiritual wellness journey.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Keystone AI uses microphone access to enable voice input for asking questions and interacting with the AI assistant.";
+				INFOPLIST_KEY_NSRemindersUsageDescription = "Keystone AI can create reminders for daily devotions, study sessions, and spiritual growth activities.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Keystone AI uses speech recognition to convert your voice input into text for natural conversation with the AI assistant.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.keystoneai.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A100000B9 /* Build configuration list for PBXProject "KeystoneAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A100000CA /* Debug */,
+				A100000CB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A100000CC /* Build configuration list for PBXNativeTarget "KeystoneAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A100000CD /* Debug */,
+				A100000CE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A100000B6 /* Project object */;
+}

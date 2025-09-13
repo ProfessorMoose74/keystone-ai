@@ -2,7 +2,9 @@
   "permissions": {
     "allow": [
       "Read(//c/Users/rober/Downloads/**)",
-      "Bash(mkdir:*)"
+      "Bash(mkdir:*)",
+      "Bash(chmod:*)",
+      "WebSearch"
     ],
     "deny": [],
     "ask": []

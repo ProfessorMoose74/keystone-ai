@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Daily Wisdom Shortcut -->
+    <shortcut
+        android:shortcutId="daily_wisdom"
+        android:enabled="true"
+        android:icon="@drawable/ic_wisdom"
+        android:shortcutShortLabel="@string/daily_wisdom_short"
+        android:shortcutLongLabel="@string/daily_wisdom_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.keystoneai"
+            android:targetClass="com.keystoneai.MainActivity">
+            <extra android:name="show_daily_wisdom" android:value="true" />
+        </intent>
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+
+    <!-- Ask About Forgiveness -->
+    <shortcut
+        android:shortcutId="ask_forgiveness"
+        android:enabled="true"
+        android:icon="@drawable/ic_forgiveness"
+        android:shortcutShortLabel="@string/forgiveness_short"
+        android:shortcutLongLabel="@string/forgiveness_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.keystoneai"
+            android:targetClass="com.keystoneai.MainActivity">
+            <extra android:name="auto_query" android:value="What does the Bible say about forgiveness?" />
+            <extra android:name="context" android:value="personal" />
+        </intent>
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+
+    <!-- Constitutional Principles -->
+    <shortcut
+        android:shortcutId="constitutional_principles"
+        android:enabled="true"
+        android:icon="@drawable/ic_constitution"
+        android:shortcutShortLabel="@string/constitution_short"
+        android:shortcutLongLabel="@string/constitution_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.keystoneai"
+            android:targetClass="com.keystoneai.MainActivity">
+            <extra android:name="auto_query" android:value="What do the founding fathers say about limited government?" />
+            <extra android:name="context" android:value="policy" />
+        </intent>
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+
+    <!-- Economic Wisdom -->
+    <shortcut
+        android:shortcutId="economic_wisdom"
+        android:enabled="true"
+        android:icon="@drawable/ic_economics"
+        android:shortcutShortLabel="@string/economics_short"
+        android:shortcutLongLabel="@string/economics_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.keystoneai"
+            android:targetClass="com.keystoneai.MainActivity">
+            <extra android:name="auto_query" android:value="What does Austrian economics teach about free markets?" />
+            <extra android:name="context" android:value="general" />
+        </intent>
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+
+</shortcuts>

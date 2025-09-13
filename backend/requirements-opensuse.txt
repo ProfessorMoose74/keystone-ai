@@ -1,0 +1,70 @@
+# Keystone AI Backend Requirements - OpenSUSE 16 Server
+# Production-ready dependencies for OpenSUSE deployment
+
+# Core Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# Database
+sqlalchemy[asyncio]==2.0.23
+asyncpg==0.29.0
+alembic==1.12.1
+redis==5.0.1
+psycopg2-binary==2.9.9
+
+# Vector Database & ML
+chromadb==0.4.18
+langchain==0.0.350
+langchain-openai==0.0.2
+langchain-community==0.0.7
+sentence-transformers==2.2.2
+
+# AI/ML Models
+openai==1.3.7
+anthropic==0.7.8
+transformers==4.36.0
+torch==2.1.1+cpu --extra-index-url https://download.pytorch.org/whl/cpu
+tokenizers==0.15.0
+
+# HTTP Client
+httpx==0.25.2
+requests==2.31.0
+
+# Authentication & Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.1.2
+python-multipart==0.0.6
+
+# Configuration & Environment
+python-dotenv==1.0.0
+pyyaml==6.0.1
+
+# Background Tasks
+celery==5.3.4
+kombu==5.3.4
+
+# File Processing
+PyPDF2==3.0.1
+python-docx==1.1.0
+
+# Monitoring & Logging
+structlog==23.2.0
+sentry-sdk[fastapi]==1.38.0
+prometheus-client==0.19.0
+
+# Development & Testing (optional for production)
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+black==23.11.0
+flake8==6.1.0
+mypy==1.7.1
+
+# System Dependencies for OpenSUSE 16
+# Install these via zypper on OpenSUSE:
+# sudo zypper install python3-devel postgresql-devel gcc gcc-c++
+# sudo zypper install redis postgresql-server
+# sudo zypper install nginx  # for reverse proxy
