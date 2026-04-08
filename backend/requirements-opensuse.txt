@@ -30,10 +30,10 @@ tokenizers==0.15.0
 
 # HTTP Client
 httpx==0.25.2
-requests==2.31.0
+requests==2.33.0
 
 # Authentication & Security
-python-jose[cryptography]==3.3.0
+python-jose[cryptography]==3.4.0
 passlib[bcrypt]==1.7.4
 bcrypt==4.1.2
 python-multipart==0.0.6
@@ -52,7 +52,7 @@ python-docx==1.1.0
 
 # Monitoring & Logging
 structlog==23.2.0
-sentry-sdk[fastapi]==1.38.0
+sentry-sdk[fastapi]==1.45.1
 prometheus-client==0.19.0
 
 # Development & Testing (optional for production)
