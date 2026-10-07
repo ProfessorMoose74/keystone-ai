@@ -1,5 +1,5 @@
 from typing import Dict, Any, Optional
-import PyPDF2
+import pypdf
 import io
 import re
 import logging
@@ -34,7 +34,7 @@ class DocumentProcessor:
     async def _process_pdf(self, content: bytes, metadata: Dict[str, Any]) -> str:
         try:
             pdf_file = io.BytesIO(content)
-            pdf_reader = PyPDF2.PdfReader(pdf_file)
+            pdf_reader = pypdf.PdfReader(pdf_file)
             
             text_content = []
             for page_num in range(len(pdf_reader.pages)):
